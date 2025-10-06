@@ -1,0 +1,259 @@
+{
+  "planets": [
+    {
+      "name": "Mercury",
+      "mass_kg": "3.3011e23",
+      "distance_from_sun_au": "0.387",
+      "orbital_period_days": 87.97,
+      "radius_km": 2439.7,
+      "type": "terrestrial",
+      "moons": []
+    },
+    {
+      "name": "Venus",
+      "mass_kg": "4.8675e24",
+      "distance_from_sun_au": "0.723",
+      "orbital_period_days": 224.7,
+      "radius_km": 6051.8,
+      "type": "terrestrial",
+      "moons": []
+    },
+    {
+      "name": "Earth",
+      "mass_kg": "5.972e24",
+      "distance_from_sun_au": "1.000",
+      "orbital_period_days": 365.25,
+      "radius_km": 6371.0,
+      "type": "terrestrial",
+      "moons": [
+        {
+          "name": "Moon",
+          "diameter_km": 3474.8,
+          "discovery_year": null
+        }
+      ]
+    },
+    {
+      "name": "Mars",
+      "mass_kg": "6.4171e23",
+      "distance_from_sun_au": "1.524",
+      "orbital_period_days": 686.98,
+      "radius_km": 3389.5,
+      "type": "terrestrial",
+      "moons": [
+        {
+          "name": "Phobos",
+          "diameter_km": 22.2,
+          "discovery_year": 1877
+        },
+        {
+          "name": "Deimos",
+          "diameter_km": 12.4,
+          "discovery_year": 1877
+        }
+      ]
+    },
+    {
+      "name": "Jupiter",
+      "mass_kg": "1.8982e27",
+      "distance_from_sun_au": "5.204",
+      "orbital_period_days": 4332.59,
+      "radius_km": 69911,
+      "type": "gas giant",
+      "moons": [
+        {
+          "name": "Io",
+          "diameter_km": 3643.2,
+          "discovery_year": 1610
+        },
+        {
+          "name": "Europa",
+          "diameter_km": 3121.6,
+          "discovery_year": 1610
+        },
+        {
+          "name": "Ganymede",
+          "diameter_km": 5268.2,
+          "discovery_year": 1610
+        },
+        {
+          "name": "Callisto",
+          "diameter_km": 4820.6,
+          "discovery_year": 1610
+        },
+        {
+          "name": "Amalthea",
+          "diameter_km": 167,
+          "discovery_year": 1892
+        },
+        {
+          "name": "Himalia",
+          "diameter_km": 67,
+          "discovery_year": 1904
+        },
+        {
+          "name": "Lysithea",
+          "diameter_km": 36,
+          "discovery_year": 1938
+        },
+        {
+          "name": "Elara",
+          "diameter_km": 86,
+          "discovery_year": 1905
+        }
+      ]
+    },
+    {
+      "name": "Saturn",
+      "mass_kg": "5.6834e26",
+      "distance_from_sun_au": "9.573",
+      "orbital_period_days": 10759.22,
+      "radius_km": 58232,
+      "type": "gas giant",
+      "moons": [
+        {
+          "name": "Titan",
+          "diameter_km": 5149,
+          "discovery_year": 1655
+        },
+        {
+          "name": "Rhea",
+          "diameter_km": 1527,
+          "discovery_year": 1672
+        },
+        {
+          "name": "Iapetus",
+          "diameter_km": 1469,
+          "discovery_year": 1671
+        },
+        {
+          "name": "Dione",
+          "diameter_km": 1123,
+          "discovery_year": 1684
+        },
+        {
+          "name": "Tethys",
+          "diameter_km": 1062,
+          "discovery_year": 1684
+        },
+        {
+          "name": "Enceladus",
+          "diameter_km": 504,
+          "discovery_year": 1789
+        },
+        {
+          "name": "Mimas",
+          "diameter_km": 396,
+          "discovery_year": 1789
+        },
+        {
+          "name": "Hyperion",
+          "diameter_km": 270,
+          "discovery_year": 1848
+        }
+      ]
+    },
+    {
+      "name": "Uranus",
+      "mass_kg": "8.6810e25",
+      "distance_from_sun_au": "19.165",
+      "orbital_period_days": 30688.5,
+      "radius_km": 25362,
+      "type": "ice giant",
+      "moons": [
+        {
+          "name": "Titania",
+          "diameter_km": 1578,
+          "discovery_year": 1787
+        },
+        {
+          "name": "Oberon",
+          "diameter_km": 1523,
+          "discovery_year": 1787
+        },
+        {
+          "name": "Umbriel",
+          "diameter_km": 1169,
+          "discovery_year": 1851
+        },
+        {
+          "name": "Ariel",
+          "diameter_km": 1158,
+          "discovery_year": 1851
+        },
+        {
+          "name": "Miranda",
+          "diameter_km": 472,
+          "discovery_year": 1948
+        }
+      ]
+    },
+    {
+      "name": "Neptune",
+      "mass_kg": "1.02413e26",
+      "distance_from_sun_au": "30.178",
+      "orbital_period_days": 60182,
+      "radius_km": 24622,
+      "type": "ice giant",
+      "moons": [
+        {
+          "name": "Triton",
+          "diameter_km": 2706.8,
+          "discovery_year": 1846
+        },
+        {
+          "name": "Nereid",
+          "diameter_km": 340,
+          "discovery_year": 1949
+        },
+        {
+          "name": "Proteus",
+          "diameter_km": 420,
+          "discovery_year": 1989
+        },
+        {
+          "name": "Larissa",
+          "diameter_km": 194,
+          "discovery_year": 1989
+        }
+      ]
+    }
+  ],
+  "dwarf_planets": [
+    {
+      "name": "Pluto",
+      "mass_kg": "1.303e22",
+      "distance_from_sun_au": "39.482",
+      "orbital_period_days": 90560,
+      "radius_km": 1188.3,
+      "type": "dwarf planet",
+      "moons": [
+        {
+          "name": "Charon",
+          "diameter_km": 1212,
+          "discovery_year": 1978
+        },
+        {
+          "name": "Nix",
+          "diameter_km": 50,
+          "discovery_year": 2005
+        },
+        {
+          "name": "Hydra",
+          "diameter_km": 55,
+          "discovery_year": 2005
+        },
+        {
+          "name": "Styx",
+          "diameter_km": 16,
+          "discovery_year": 2012
+        },
+        {
+          "name": "Kerberos",
+          "diameter_km": 19,
+          "discovery_year": 2011
+        }
+      ]
+    }
+  ]
+}
